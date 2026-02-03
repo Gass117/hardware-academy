@@ -1,0 +1,8 @@
+{
+  "name": "hardware-academy",
+  "version": "1.0.0",
+  "description": "Sito web per software e tool gratuiti",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'"
+  }
+}

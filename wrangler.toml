@@ -1,0 +1,9 @@
+name = "hardware-academy"
+compatibility_date = "2024-01-01"
+main = "./index.html"
+
+[site]
+bucket = "./"
+
+# Questo è un sito statico HTML
+# Non richiede build o compilazione
