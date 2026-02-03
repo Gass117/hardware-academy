@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hardware Academy - Scopri software, tool utili e corsi di informatica. Nuovi contenuti 3 volte a settimana!">
+    <title>Hardware Academy - Software e Tool Utili</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-gradient-to-r from-blue-900 to-blue-700 text-white shadow-lg fixed w-full top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-microchip text-3xl"></i>
+                    <div>
+                        <div class="font-bold text-xl">Hardware Academy</div>
+                        <div class="text-xs text-blue-200">Software & Tool Utili</div>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover:text-blue-200 transition font-medium">Home</a>
+                    <a href="rubrica.html" class="hover:text-blue-200 transition font-medium">Rubrica</a>
+                    <a href="corsi.html" class="hover:text-blue-200 transition font-medium">Corsi Udemy</a>
+                    <a href="#contatti" class="hover:text-blue-200 transition font-medium">Contatti</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-800 px-4 pb-4">
+            <a href="index.html" class="block py-3 hover:text-blue-200 transition border-b border-blue-700">Home</a>
+            <a href="rubrica.html" class="block py-3 hover:text-blue-200 transition border-b border-blue-700">Rubrica</a>
+            <a href="corsi.html" class="block py-3 hover:text-blue-200 transition border-b border-blue-700">Corsi Udemy</a>
+            <a href="#contatti" class="block py-3 hover:text-blue-200 transition">Contatti</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white pt-32 pb-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 text-center md:text-left">
+                    <div class="inline-block bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-bold mb-6 pulse-animation">
+                        <i class="fas fa-star mr-2"></i>Nuovi contenuti 3 volte a settimana!
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                        Scopri i Migliori <span class="text-yellow-400">Tool</span> per l'Informatica
+                    </h1>
+                    <p class="text-xl mb-8 text-blue-100">
+                        Software gratuiti, guide pratiche e video tutorial per migliorare la tua produttività. Dalla sicurezza alla grafica, dal montaggio video alla programmazione.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="rubrica.html" class="bg-yellow-500 text-gray-900 font-bold py-4 px-8 rounded-lg hover:bg-yellow-400 transition duration-300 text-center shadow-lg">
+                            <i class="fas fa-rocket mr-2"></i>Esplora la Rubrica
+                        </a>
+                        <a href="corsi.html" class="border-2 border-white text-white font-bold py-4 px-8 rounded-lg hover:bg-white hover:text-blue-900 transition duration-300 text-center">
+                            <i class="fas fa-graduation-cap mr-2"></i>Corsi Udemy
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="relative">
+                        <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 shadow-2xl border border-white/20">
+                            <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Software e tecnologia" 
+                                 class="rounded-lg shadow-xl">
+                        </div>
+                        <!-- Floating cards -->
+                        <div class="hidden lg:block absolute -top-4 -right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-xl font-bold float-animation">
+                            <i class="fas fa-download mr-2"></i>100% Gratuiti
+                        </div>
+                        <div class="hidden lg:block absolute -bottom-4 -left-4 bg-purple-500 text-white px-6 py-3 rounded-lg shadow-xl font-bold float-animation-delay">
+                            <i class="fas fa-video mr-2"></i>Video Tutorial
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-white shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-blue-900 mb-2">150+</div>
+                    <div class="text-gray-600">Software Recensiti</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-900 mb-2">3x</div>
+                    <div class="text-gray-600">Nuovi Tool a Settimana</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-900 mb-2">50+</div>
+                    <div class="text-gray-600">Video Tutorial</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-900 mb-2">10+</div>
+                    <div class="text-gray-600">Categorie</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Tools Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Ultimi Tool Pubblicati</h2>
+                <p class="text-xl text-gray-600">Scopri le novità della settimana</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Tool Card 1 -->
+                <div class="tool-card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="VS Code" 
+                             class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            GRATUITO
+                        </div>
+                        <div class="absolute top-4 right-4 bg-blue-900 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            PROGRAMMAZIONE
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Visual Studio Code</h3>
+                        <p class="text-gray-600 mb-4">L'editor di codice più potente e versatile, con supporto per tutti i linguaggi di programmazione. Estensioni illimitate e completamente gratuito.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-yellow-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-2 text-gray-600 text-sm">(4.9/5)</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <a href="#" class="flex-1 bg-blue-900 text-white text-center py-3 rounded-lg hover:bg-blue-800 transition font-bold">
+                                <i class="fas fa-play mr-2"></i>Tutorial
+                            </a>
+                            <a href="https://code.visualstudio.com" target="_blank" class="flex-1 bg-green-500 text-white text-center py-3 rounded-lg hover:bg-green-600 transition font-bold">
+                                <i class="fas fa-download mr-2"></i>Download
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tool Card 2 -->
+                <div class="tool-card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="OBS Studio" 
+                             class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            GRATUITO
+                        </div>
+                        <div class="absolute top-4 right-4 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            VIDEO
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">OBS Studio</h3>
+                        <p class="text-gray-600 mb-4">Il miglior software gratuito per registrare e trasmettere in streaming. Perfetto per content creator e gamer. Open source e potentissimo.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-yellow-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-2 text-gray-600 text-sm">(4.8/5)</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <a href="#" class="flex-1 bg-blue-900 text-white text-center py-3 rounded-lg hover:bg-blue-800 transition font-bold">
+                                <i class="fas fa-play mr-2"></i>Tutorial
+                            </a>
+                            <a href="https://obsproject.com" target="_blank" class="flex-1 bg-green-500 text-white text-center py-3 rounded-lg hover:bg-green-600 transition font-bold">
+                                <i class="fas fa-download mr-2"></i>Download
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tool Card 3 -->
+                <div class="tool-card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="GIMP" 
+                             class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            GRATUITO
+                        </div>
+                        <div class="absolute top-4 right-4 bg-pink-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            GRAFICA
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">GIMP</h3>
+                        <p class="text-gray-600 mb-4">L'alternativa gratuita a Photoshop. Editor di immagini professionale con strumenti avanzati per fotoritocco e grafica digitale.</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center text-yellow-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ml-2 text-gray-600 text-sm">(4.6/5)</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <a href="#" class="flex-1 bg-blue-900 text-white text-center py-3 rounded-lg hover:bg-blue-800 transition font-bold">
+                                <i class="fas fa-play mr-2"></i>Tutorial
+                            </a>
+                            <a href="https://www.gimp.org" target="_blank" class="flex-1 bg-green-500 text-white text-center py-3 rounded-lg hover:bg-green-600 transition font-bold">
+                                <i class="fas fa-download mr-2"></i>Download
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="rubrica.html" class="inline-block bg-blue-900 text-white font-bold py-4 px-10 rounded-lg hover:bg-blue-800 transition duration-300 shadow-lg">
+                    Vedi Tutti i Tool <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Esplora per Categoria</h2>
+                <p class="text-xl text-gray-600">Trova il tool perfetto per le tue esigenze</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <a href="rubrica.html#programmazione" class="category-box bg-gradient-to-br from-blue-500 to-blue-700 text-white p-6 rounded-xl hover:scale-105 transition duration-300 shadow-lg">
+                    <i class="fas fa-code text-4xl mb-3"></i>
+                    <h3 class="font-bold text-lg">Programmazione</h3>
+                </a>
+                <a href="rubrica.html#grafica" class="category-box bg-gradient-to-br from-pink-500 to-pink-700 text-white p-6 rounded-xl hover:scale-105 transition duration-300 shadow-lg">
+                    <i class="fas fa-palette text-4xl mb-3"></i>
+                    <h3 class="font-bold text-lg">Grafica</h3>
+                </a>
+                <a href="rubrica.html#video" class="category-box bg-gradient-to-br from-purple-500 to-purple-700 text-white p-6 rounded-xl hover:scale-105 transition duration-300 shadow-lg">
+                    <i class="fas fa-video text-4xl mb-3"></i>
+                    <h3 class="font-bold text-lg">Video Editing</h3>
+                </a>
+                <a href="rubrica.html#sicurezza" class="category-box bg-gradient-to-br from-red-500 to-red-700 text-white p-6 rounded-xl hover:scale-105 transition duration-300 shadow-lg">
+                    <i class="fas fa-shield-alt text-4xl mb-3"></i>
+                    <h3 class="font-bold text-lg">Sicurezza</h3>
+                </a>
+                <a href="rubrica.html#produttivita" class="category-box bg-gradient-to-br from-green-500 to-green-700 text-white p-6 rounded-xl hover:scale-105 transition duration-300 shadow-lg">
+                    <i class="fas fa-tasks text-4xl mb-3"></i>
+                    <h3 class="font-bold text-lg">Produttività</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-900 to-purple-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Vuoi Imparare di Più?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Dai un'occhiata ai nostri corsi completi su Udemy. Dalla costruzione di PC ai fondamenti dell'hardware e software.</p>
+            <a href="corsi.html" class="inline-block bg-yellow-500 text-gray-900 font-bold py-4 px-10 rounded-lg hover:bg-yellow-400 transition duration-300 shadow-lg text-lg">
+                <i class="fas fa-graduation-cap mr-2"></i>Scopri i Corsi
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contatti" class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i class="fas fa-microchip text-3xl text-blue-400"></i>
+                        <div>
+                            <div class="font-bold text-xl">Hardware Academy</div>
+                            <div class="text-xs text-gray-400">Software & Tool Utili</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">La tua guida completa al mondo del software gratuito e dei tool più utili per l'informatica.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-lg">Link Veloci</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="rubrica.html" class="text-gray-400 hover:text-white transition">Rubrica Tool</a></li>
+                        <li><a href="corsi.html" class="text-gray-400 hover:text-white transition">Corsi Udemy</a></li>
+                        <li><a href="#contatti" class="text-gray-400 hover:text-white transition">Contatti</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-lg">Categorie</h4>
+                    <ul class="space-y-2">
+                        <li><a href="rubrica.html#programmazione" class="text-gray-400 hover:text-white transition">Programmazione</a></li>
+                        <li><a href="rubrica.html#grafica" class="text-gray-400 hover:text-white transition">Grafica</a></li>
+                        <li><a href="rubrica.html#video" class="text-gray-400 hover:text-white transition">Video Editing</a></li>
+                        <li><a href="rubrica.html#sicurezza" class="text-gray-400 hover:text-white transition">Sicurezza</a></li>
+                        <li><a href="rubrica.html#produttivita" class="text-gray-400 hover:text-white transition">Produttività</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-lg">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Ricevi i nuovi tool direttamente nella tua inbox!</p>
+                    <form class="flex flex-col gap-2">
+                        <input type="email" placeholder="La tua email" class="px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:border-blue-500">
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition font-bold">
+                            <i class="fas fa-paper-plane mr-2"></i>Iscriviti
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>© 2024 Hardware Academy. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

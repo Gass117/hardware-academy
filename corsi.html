@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Corsi completi di informatica su Udemy - Hardware Academy">
+    <title>Corsi Udemy - Hardware Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-gradient-to-r from-blue-900 to-blue-700 text-white shadow-lg fixed w-full top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-microchip text-3xl"></i>
+                    <div>
+                        <div class="font-bold text-xl">Hardware Academy</div>
+                        <div class="text-xs text-blue-200">Software & Tool Utili</div>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover:text-blue-200 transition font-medium">Home</a>
+                    <a href="rubrica.html" class="hover:text-blue-200 transition font-medium">Rubrica</a>
+                    <a href="corsi.html" class="text-yellow-400 font-medium">Corsi Udemy</a>
+                    <a href="index.html#contatti" class="hover:text-blue-200 transition font-medium">Contatti</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-800 px-4 pb-4">
+            <a href="index.html" class="block py-3 hover:text-blue-200 transition border-b border-blue-700">Home</a>
+            <a href="rubrica.html" class="block py-3 hover:text-blue-200 transition border-b border-blue-700">Rubrica</a>
+            <a href="corsi.html" class="block py-3 text-yellow-400 border-b border-blue-700">Corsi Udemy</a>
+            <a href="index.html#contatti" class="block py-3 hover:text-blue-200 transition">Contatti</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-blue-900 via-purple-900 to-blue-800 text-white pt-32 pb-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="inline-block bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-bold mb-6">
+                    <i class="fas fa-graduation-cap mr-2"></i>CORSI COMPLETI SU UDEMY
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                    Impara l'Informatica <br>da Zero
+                </h1>
+                <p class="text-xl mb-8 text-blue-100">
+                    Corsi pratici e completi per diventare esperto di hardware e software. Dalle basi alla costruzione del tuo PC perfetto.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#corsi" class="bg-yellow-500 text-gray-900 font-bold py-4 px-8 rounded-lg hover:bg-yellow-400 transition duration-300 shadow-lg">
+                        <i class="fas fa-book mr-2"></i>Vedi i Corsi
+                    </a>
+                    <a href="#recensioni" class="border-2 border-white text-white font-bold py-4 px-8 rounded-lg hover:bg-white hover:text-blue-900 transition duration-300">
+                        <i class="fas fa-star mr-2"></i>Recensioni
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-12 bg-white shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-blue-900 mb-2">5000+</div>
+                    <div class="text-gray-600">Studenti</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-900 mb-2">4.8/5</div>
+                    <div class="text-gray-600">Rating Medio</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-900 mb-2">20+ Ore</div>
+                    <div class="text-gray-600">Di Contenuti</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-900 mb-2">100%</div>
+                    <div class="text-gray-600">Pratico</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="corsi" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">I Nostri Corsi</h2>
+                <p class="text-xl text-gray-600">Scegli il corso perfetto per le tue esigenze</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <!-- Course 1 - Main Course -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition duration-300 border-4 border-yellow-500 relative">
+                    <div class="absolute top-4 right-4 bg-yellow-500 text-gray-900 text-sm font-bold px-4 py-2 rounded-full z-10 animate-bounce">
+                        <i class="fas fa-star mr-1"></i>PIÙ VENDUTO
+                    </div>
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Corso Hardware" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-3xl font-bold text-white mb-2">Fondamenti di Hardware</h3>
+                            <p class="text-blue-200">Il corso completo per costruire il tuo PC</p>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="flex items-center text-yellow-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-2 text-gray-700 font-bold">(4.9/5)</span>
+                            </div>
+                            <div class="text-gray-600">
+                                <i class="fas fa-users mr-2"></i>3,500+ studenti
+                            </div>
+                        </div>
+
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Cosa Imparerai:</h4>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Come scegliere e assemblare ogni componente del PC</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Installazione e configurazione del sistema operativo</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Troubleshooting e risoluzione problemi comuni</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Ottimizzazione e manutenzione del sistema</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Upgrade e personalizzazione avanzata</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-4 mb-6 text-center">
+                            <div class="bg-blue-50 p-3 rounded-lg">
+                                <div class="text-2xl font-bold text-blue-900">15+</div>
+                                <div class="text-xs text-gray-600">Ore Video</div>
+                            </div>
+                            <div class="bg-blue-50 p-3 rounded-lg">
+                                <div class="text-2xl font-bold text-blue-900">50+</div>
+                                <div class="text-xs text-gray-600">Lezioni</div>
+                            </div>
+                            <div class="bg-blue-50 p-3 rounded-lg">
+                                <div class="text-2xl font-bold text-blue-900">85%</div>
+                                <div class="text-xs text-gray-600">Pratica</div>
+                            </div>
+                        </div>
+
+                        <div class="mb-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-600">Include:</span>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">
+                                    <i class="fas fa-book mr-1"></i>Manuale PDF
+                                </span>
+                                <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">
+                                    <i class="fas fa-download mr-1"></i>Risorse Scaricabili
+                                </span>
+                                <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">
+                                    <i class="fas fa-certificate mr-1"></i>Certificato
+                                </span>
+                                <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">
+                                    <i class="fas fa-infinity mr-1"></i>Accesso Illimitato
+                                </span>
+                            </div>
+                        </div>
+
+                        <a href="#" class="block w-full bg-gradient-to-r from-blue-600 to-blue-800 text-white text-center py-4 rounded-lg hover:from-blue-700 hover:to-blue-900 transition duration-300 font-bold text-lg shadow-lg">
+                            <i class="fas fa-shopping-cart mr-2"></i>Vai su Udemy
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition duration-300">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Corso Software" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-3xl font-bold text-white mb-2">Software Essenziali</h3>
+                            <p class="text-blue-200">Padroneggia i migliori tool gratuiti</p>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="flex items-center text-yellow-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ml-2 text-gray-700 font-bold">(4.7/5)</span>
+                            </div>
+                            <div class="text-gray-600">
+                                <i class="fas fa-users mr-2"></i>1,800+ studenti
+                            </div>
+                        </div>
+
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Cosa Imparerai:</h4>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Programmazione con Visual Studio Code e Git</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Editing video con DaVinci Resolve</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Grafica con GIMP e Inkscape</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Produttività con suite office gratuite</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span class="text-gray-700">Sicurezza e protezione dati</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-4 mb-6 text-center">
+                            <div class="bg-purple-50 p-3 rounded-lg">
+                                <div class="text-2xl font-bold text-purple-900">10+</div>
+                                <div class="text-xs text-gray-600">Ore Video</div>
+                            </div>
+                            <div class="bg-purple-50 p-3 rounded-lg">
+                                <div class="text-2xl font-bold text-purple-900">35+</div>
+                                <div class="text-xs text-gray-600">Lezioni</div>
+                            </div>
+                            <div class="bg-purple-50 p-3 rounded-lg">
+                                <div class="text-2xl font-bold text-purple-900">20+</div>
+                                <div class="text-xs text-gray-600">Software</div>
+                            </div>
+                        </div>
+
+                        <div class="mb-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-600">Include:</span>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">
+                                    <i class="fas fa-file-code mr-1"></i>Project Files
+                                </span>
+                                <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">
+                                    <i class="fas fa-video mr-1"></i>Video Tutorial
+                                </span>
+                                <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">
+                                    <i class="fas fa-certificate mr-1"></i>Certificato
+                                </span>
+                                <span class="bg-gray-100 text-gray-700 text-xs px-3 py-1 rounded-full">
+                                    <i class="fas fa-infinity mr-1"></i>Accesso Illimitato
+                                </span>
+                            </div>
+                        </div>
+
+                        <a href="#" class="block w-full bg-gradient-to-r from-purple-600 to-purple-800 text-white text-center py-4 rounded-lg hover:from-purple-700 hover:to-purple-900 transition duration-300 font-bold text-lg shadow-lg">
+                            <i class="fas fa-shopping-cart mr-2"></i>Vai su Udemy
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Perché Scegliere i Nostri Corsi</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-laptop-code text-3xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">85% Contenuti Pratici</h3>
+                    <p class="text-gray-600">Impara facendo. La maggior parte del corso è dedicata a esercizi pratici e progetti reali.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-book text-3xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Manuale Completo</h3>
+                    <p class="text-gray-600">Ricevi il libro del corso in formato PDF con tutte le spiegazioni e risorse extra scaricabili.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="bg-yellow-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-certificate text-3xl text-yellow-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Certificato Riconosciuto</h3>
+                    <p class="text-gray-600">Al completamento ottieni un certificato ufficiale di Udemy da aggiungere al tuo CV.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="recensioni" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Cosa Dicono gli Studenti</h2>
+                <p class="text-xl text-gray-600">Recensioni verificate da Udemy</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex items-center text-yellow-500 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Corso eccellente! Sono riuscito a montare il mio primo PC da gaming seguendo le istruzioni passo dopo passo. Il manuale PDF è utilissimo!"</p>
+                    <div class="flex items-center">
+                        <div class="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-3">
+                            M
+                        </div>
+                        <div>
+                            <div class="font-bold text-gray-900">Marco R.</div>
+                            <div class="text-sm text-gray-500">Studente Verificato</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex items-center text-yellow-500 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Spiegazioni chiare e dettagliate. Ho imparato tantissimo sull'hardware e ora sono in grado di fare upgrade al mio PC da solo!"</p>
+                    <div class="flex items-center">
+                        <div class="bg-pink-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-3">
+                            G
+                        </div>
+                        <div>
+                            <div class="font-bold text-gray-900">Giulia S.</div>
+                            <div class="text-sm text-gray-500">Studente Verificato</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex items-center text-yellow-500 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Ottimo rapporto qualità-prezzo. Le lezioni pratiche sono fantastiche e ho imparato a risolvere problemi che non riuscivo a capire prima."</p>
+                    <div class="flex items-center">
+                        <div class="bg-green-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold mr-3">
+                            A
+                        </div>
+                        <div>
+                            <div class="font-bold text-gray-900">Andrea B.</div>
+                            <div class="text-sm text-gray-500">Studente Verificato</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-900 to-purple-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Inizia Oggi il Tuo Percorso</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Unisciti a migliaia di studenti che hanno imparato a padroneggiare l'hardware e il software</p>
+            <a href="#corsi" class="inline-block bg-yellow-500 text-gray-900 font-bold py-4 px-10 rounded-lg hover:bg-yellow-400 transition duration-300 shadow-lg text-lg">
+                <i class="fas fa-graduation-cap mr-2"></i>Iscriviti Ora
+            </a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Domande Frequenti</h2>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 transition flex justify-between items-center">
+                        <span class="font-bold text-gray-900">Ho bisogno di conoscenze pregresse?</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 py-4 bg-white">
+                        <p class="text-gray-700">No, i corsi partono dalle basi. Sono progettati per principianti assoluti ma contengono anche contenuti avanzati per chi vuole approfondire.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 transition flex justify-between items-center">
+                        <span class="font-bold text-gray-900">Per quanto tempo ho accesso al corso?</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 py-4 bg-white">
+                        <p class="text-gray-700">Hai accesso illimitato a vita! Puoi seguire il corso al tuo ritmo e rivedere le lezioni quando vuoi.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 transition flex justify-between items-center">
+                        <span class="font-bold text-gray-900">Posso ottenere un rimborso?</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 py-4 bg-white">
+                        <p class="text-gray-700">Sì, Udemy offre una garanzia di rimborso di 30 giorni. Se il corso non soddisfa le tue aspettative, puoi richiedere il rimborso completo.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left bg-gray-50 hover:bg-gray-100 transition flex justify-between items-center">
+                        <span class="font-bold text-gray-900">Il certificato è riconosciuto?</span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 py-4 bg-white">
+                        <p class="text-gray-700">Ricevi un certificato ufficiale di completamento da Udemy che puoi aggiungere al tuo CV o profilo LinkedIn.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i class="fas fa-microchip text-3xl text-blue-400"></i>
+                        <div>
+                            <div class="font-bold text-xl">Hardware Academy</div>
+                            <div class="text-xs text-gray-400">Software & Tool Utili</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">La tua guida completa al mondo del software gratuito e dei tool più utili per l'informatica.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-lg">Link Veloci</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="rubrica.html" class="text-gray-400 hover:text-white transition">Rubrica Tool</a></li>
+                        <li><a href="corsi.html" class="text-gray-400 hover:text-white transition">Corsi Udemy</a></li>
+                        <li><a href="index.html#contatti" class="text-gray-400 hover:text-white transition">Contatti</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-lg">Corsi</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Fondamenti Hardware</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Software Essenziali</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Certificazioni</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Recensioni</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-lg">Social</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>© 2024 Hardware Academy. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
